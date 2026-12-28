@@ -1,0 +1,14 @@
+points 18 collinear_triples 0 convex_hexagons 7
+hexagons [(0, 4, 6, 9, 13, 16), (0, 4, 6, 9, 13, 17), (0, 4, 6, 9, 16, 17), (0, 4, 6, 13, 16, 17), (0, 4, 9, 13, 16, 17), (0, 6, 9, 13, 16, 17), (4, 6, 9, 13, 16, 17)]
+signotope_axiom_violations 0
+signotope_convex_hexagons 2
+signotope_hexagons [(0, 1, 2, 3, 12, 14), (4, 7, 13, 15, 16, 17)]
+VERIFY OK
+impl2 convex_hexagons 7 [(0, 4, 6, 9, 13, 16), (0, 4, 6, 9, 13, 17), (0, 4, 6, 9, 16, 17), (0, 4, 6, 13, 16, 17), (0, 4, 9, 13, 16, 17), (0, 6, 9, 13, 16, 17), (4, 6, 9, 13, 16, 17)]
+impl2 signotope_convex_hexagons 2 [(0, 1, 2, 3, 12, 14), (4, 7, 13, 15, 16, 17)]
+VERIFY2 OK
+duplicate_point exit 1 rejected
+moved_point exit 1 rejected
+flipped_signotope_sign exit 1 rejected
+collinear_midpoint exit 1 rejected
+NEGATIVE CONTROLS OK
